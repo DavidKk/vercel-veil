@@ -32,7 +32,7 @@
     "@vercel/analytics": "^1.5.0",
     "@vercel/speed-insights": "^2.1.1",
     "ahooks": "^3.11.0",
-    "cookie": "^1.0.2",
+    "cookie": "^2.0.2",
     "css-select": "^6.0.0",
     "fast-xml-parser": "^5.12.0",
     "feather-icons-react": "^0.8.1",
