@@ -203,8 +203,8 @@ importers:
         specifier: ^6.3.1
         version: 6.3.1
       marked:
-        specifier: ^15.0.12
-        version: 15.0.12
+        specifier: ^18.4.2
+        version: 18.4.2
       next:
         specifier: 16.5.1
         version: 16.5.1(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3882,9 +3882,9 @@ packages:
     resolution: {integrity: sha512-hdN1wVrZbb29eBGiGjJbeP8JbKjq1urkHJ/LIP/NY48MZ1QVXUsQBV1G1zvYFHn1XE06cwjBsOI2K3Ulnj1YXQ==}
     engines: {node: '>=8'}
 
-  marked@15.0.12:
-    resolution: {integrity: sha512-8dD6FusOQSrpv9Z1rdNMdlSgQOIP880DHqnohobOmYLElGEqAL/JvxvuxZO16r4HtjTlfPRDC1hbvxC9dPN2nA==}
-    engines: {node: '>= 18'}
+  marked@18.4.2:
+    resolution: {integrity: sha512-EHujIgGWudiac7qfNcbxZNaxyQej0dGsZhcxGzbnO4HeqaAntrvOnVE5RGrDRMMLjnmooblSINei/xD05Ma0wQ==}
+    engines: {node: '>= 20'}
     hasBin: true
 
   math-intrinsics@1.1.0:
@@ -9381,7 +9381,7 @@ snapshots:
 
   map-obj@4.3.0: {}
 
-  marked@15.0.12: {}
+  marked@18.4.2: {}
 
   math-intrinsics@1.1.0: {}
 
